@@ -117,7 +117,7 @@ Run it again: the `TextBox` does not occupy the entire Window's client area anym
     </Window>
 ```
 
-Run it again<sup id="g1">[1](#f1)</sup> and you should get a less awkward result. Click the button, of course, does nothing. Let's change that.
+Run it again<sup name="g1">[1](#f1)</sup> and you should get a less awkward result. Click the button, of course, does nothing. Let's change that.
 
 Whenever the user clicks the button, we want the contents of the text box to be converted from degrees Fahrenheit to degrees Celsius. We can achieve this by asking the button to execute a piece of code whenever the user clicks on it. This is achieved using the `Click` event:
 
@@ -292,4 +292,4 @@ Snapshot tag: `second-conversion-button`
 
 Snapshot tag: `second-textbox`
 
-<b id="f1">1</b> Obsessively checking your work all the time (e.g. by launching your application or running the tests) is highly recommended. Too many students spend their time writing dozen lines of code only to find out that something somewhere does not work as intended and they have to lose time tracking down the bug(s). If, however, you force yourself to check your work after every little change, finding the culprit will be trivial.[↩](#g1)
+<b name="f1">1</b> Obsessively checking your work all the time (e.g. by launching your application or running the tests) is highly recommended. Too many students spend their time writing dozen lines of code only to find out that something somewhere does not work as intended and they have to lose time tracking down the bug(s). If, however, you force yourself to check your work after every little change, finding the culprit will be trivial.[↩](#g1)
