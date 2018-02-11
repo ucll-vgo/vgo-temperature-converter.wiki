@@ -1,176 +1,60 @@
-# Getting started
+# Disclaimer
 
-```
-$ git clone https://github.com/UCLeuvenLimburg/vgo-temperature-converter.git temperature-converter
-$ cd temperature-converter
-$ git checkout empty-project
-```
+This tutorial teaches you the basics of WPF. Many students have the bad habit of viewing this as an exercise they're supposed to make, a randomly imposed obstacle that keeps then from starting work on the actual project that will be graded.
+As a consequence, they try to get through the instructions as quickly as they are able to without taking the time to *understand* what they're doing.
 
-# Basics
-Let's start by adding a textbox to the window. Open `MainWindow.xaml`
-and make the following changes:
-```diff
-    <Window x:Class="TemperatureConverter.MainWindow"
-            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-            xmlns:local="clr-namespace:TemperatureConverter"
-            mc:Ignorable="d"
-            Title="MainWindow" Height="350" Width="525">
--       <Grid>
--               
--       </Grid>
-+       <TextBox />
-    </Window>
-```
+It is imperative that you see this exercise as a useful source of information. Take your time to actually *read* what you copy-pasted. Check that your interpretation is correct by experimenting: make small changes and verify that they do what you expected to. If they don't, don't ignore it but investigate or ask the lecturers about it. If you follow this advice, making the final project will be a *much* smoother experience.
 
-Compare XAML/cs to HTML/JS.
+1. [Setting up the git repository](git.md)
+2. [First steps](first-steps.md)
+3. [Layout](layout.md)
 
-Run the program (`CTRL+F5`). A window should appear containing a giant text box
-in which you can type random text.
+# Functionality
 
-We now try to add a second text box:
+Create single TextBox.
+Add Button "Convert Fahrenheit". Requires StackPanel.
+Implement Button's Click event. Give TextBox name.
 
-```diff
-    <Window x:Class="TemperatureConverter.MainWindow"
-            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-            xmlns:local="clr-namespace:TemperatureConverter"
-            mc:Ignorable="d"
-            Title="MainWindow" Height="350" Width="525">
-        <TextBox />
-+       <TextBox />
-    </Window>
-```
+Exercise: Add second Button "Convert Celsius".
+Exercise: Make second TextBox.
 
-Visual Studio complains: 
+Adding labels.
+Add SolidColorBrush background to labels.
+Change to GradientBrush.
+Set TextBox's alignment to Center.
+Place Buttons to the right of the TextBoxes. Requires Grid, attached properties.
 
-```
-The property 'Content' is set more than once.
-```
+Exercise: Add Kelvin
 
-The reason for this error messages is that a `Window` can contain
-only a single child element. This may seem rather absurd:
-how are we to build a decent GUI with such an extreme restriction?
-But it actually makes perfect sense.
+Remove Buttons.
+Add Slider. Handle ValueChanged event.
 
-Let's assume a `Window` does indeed allow for multiple children.
-Layout-wise, many questions arise:
+Introduce Bindings.
+First only for Kelvin.
+Then use ValueConverters for Celsius and Fahrenheit. Requires Resources.
 
-* How should the child controls be positioned? Vertically? Horizontally?
-* How should they be aligned? Should they be at the top. Should they instead be attached to the right side?
-* What size should they be? Should they fill the window, or only use whatever room they actually need?
+# Design
+Problems:
+* Cannot edit text boxes
+* Hardcoded scales
+* Domain code stuck in WPF-specific class
+* Duplicate code in V
 
-It would certainly have been possible for the authors of WPF to put this extra layout functionality in the `Window` class, but design-wise, that would have been a terrible idea. First, the `Window` class would need to contain a large amount of extra code. Secondly, all this code would need to be duplicated wherever the same layout logic is required.
+Introduce ConverterViewModel with single field TemperatureInKelvin
+Redirect bindings
 
-Instead, WPF introduces *layout panels*. These are specials objects that take a number of child controls and position them according to certain rules. For example,
+Create ITemperatureScale.
+Implement Kelvin, Celsius, Fahrenheit.
 
-* `StackPanel` can be used to arrange controls either horizontally or vertically. For example, a typical listbox shows its items one below the other. In WPF, you would use a `StackPanel` to achieve that.
-* `Grid` lets you position controls in a grid. This panel comes in handy when you want to align controls.
-* `DockPanel` puts controls at the edges. For example, to place a toolbar at the top and a status bar at the bottom, you'd use a `DockPanel`.
+Create TemperatureScaleViewModel. Links to ConverterVM and ITemperatureScale. ConverterVM creates one for each scale.
+Bind name and value. Use Mode=OneWay because no setter.
+Notice name works, but value does respond to slider changes.
+Time for observability.
 
-Let's fix the above code.
-
-```diff
-    <Window x:Class="TemperatureConverter.MainWindow"
-            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-            xmlns:local="clr-namespace:TemperatureConverter"
-            mc:Ignorable="d"
-            Title="MainWindow" Height="350" Width="525">
-+       <StackPanel>
-            <TextBox />
-            <TextBox />
-+       </StackPanel>
-    </Window>
-```
-
-Both `TextBox`es are now placed inside a `StackPanel`. Notice how the `Window`
-itself contains only one child, i.e., the `StackPanel`. You can also see that both `ListBox`es are placed one below the other.
-
-By default, a `StackPanel` will layout its children vertically. You can also ask it to arrange them horizontally instead:
-
-```diff
-    <Window x:Class="TemperatureConverter.MainWindow"
-            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-            xmlns:local="clr-namespace:TemperatureConverter"
-            mc:Ignorable="d"
-            Title="MainWindow" Height="350" Width="525">
--       <StackPanel>
-+       <StackPanel Orientation="Horizontal">
-            <TextBox />
-            <TextBox />
-        </StackPanel>
-    </Window>
-```
-
-The resulting layout is does not make particularly much sense.
-Bring the world back to sanity by removing the `Orientation` property.
-We'll look at other panels later.
-
-```diff
-    <Window x:Class="TemperatureConverter.MainWindow"
-            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-            xmlns:local="clr-namespace:TemperatureConverter"
-            mc:Ignorable="d"
-            Title="MainWindow" Height="350" Width="525">
--       <StackPanel Orientation="Horizontal">
-+       <StackPanel>
-            <TextBox />
-            <TextBox />
-        </StackPanel>
-    </Window>
-```
+# Observability
+Expand ConverterVM.TemperatureInKelvin's getters and setters.
+Add Update to TemperatureScaleVMs.
+Have ConverterVM call Update in TemperatureInKelvin's setter.
 
 
-# Adding a `Button` (add-button)
-Let's add a `Button`.
-
-```diff
-    <Window x:Class="TemperatureConverter.MainWindow"
-            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-            xmlns:local="clr-namespace:TemperatureConverter"
-            mc:Ignorable="d"
-            Title="MainWindow" Height="350" Width="525">
-        <StackPanel>
-            <TextBox />
-            <TextBox />
-+           <Button />
-        </StackPanel>
-    </Window>
-```
-
-If you run the program, you'll see that the `Button` contains no text. Since only people in sci-fi movies are able to understand such UIs, we better add a label.
-
-```diff
-    <Window x:Class="TemperatureConverter.MainWindow"
-            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-            xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-            xmlns:local="clr-namespace:TemperatureConverter"
-            mc:Ignorable="d"
-            Title="MainWindow" Height="350" Width="525">
-        <StackPanel>
-            <TextBox />
-            <TextBox />
--           <Button />
-+           <Button Content="Convert!" />
-        </StackPanel>
-    </Window>
-```
-
+# ItemsControl
