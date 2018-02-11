@@ -6,8 +6,8 @@ As a consequence, they try to get through the instructions as quickly as they ar
 It is imperative that you see this exercise as a useful source of information. Take your time to actually *read* what you copy-pasted. Check that your interpretation is correct by experimenting: make small changes and verify that they do what you expected to. If they don't, don't ignore it but investigate or ask the lecturers about it. If you follow this advice, making the final project will be a *much* smoother experience.
 
 1. [Setting up the git repository](git)
-2. [First steps](first-steps.md)
-3. [Layout](layout.md)
+2. [First steps](first-steps)
+3. [Layout](layout)
 
 # Functionality
 
