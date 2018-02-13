@@ -8,6 +8,7 @@ It is imperative that you see this exercise as a useful source of information. T
 1. [Setting up the git repository](git)
 2. [First steps](first-steps)
 3. [Layout](layout)
+3. [Bindings](bindings)
 
 # Functionality
 

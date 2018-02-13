@@ -395,5 +395,22 @@ Snapshot: `celsius-grid`
 > ## Exercise
 >
 > Give the Fahrenheit related controls the same `Grid`-treatment.
+>
+> Note: do not put the Fahrenheit controls in the same grid (i.e., by adding extra rows to the existing grid). Instead, make a whole new grid.
 
 Snapshot: `fahrenheit-grid`
+
+> ## Exercise
+>
+> Add a third set of controls, this time for the Kelvin scale. Have every button update the text boxes of the two other scales, e.g., if I press "Convert" next to Celsius, both the Fahrenheit and Kelvin temperatures should be updated.
+>
+> Currently, the Click-handling methods are called `ConvertToFahrenheit` and `ConvertToCelsius`. These names won't do anymore, since each method now needs to convert to *two* scales. Use `ConvertCelsius`, `ConvertFahrenheit` and `ConvertKelvin` instead, where `ConvertCelsius` reads in the Celsius text box and converts its value to Fahrenheit and Kelvin, etc.
+>
+> **Do not skip** this exercise, we need Kelvin for later.
+
+As always, check your work. Test it as follows:
+* Enter 0 in the Celsius text box and press the correspondig Convert button. Fahrenheit should now contain 32 and Kelvin 273.15.
+* Enter 100 in the Fahrenheit text box and press Convert. Expected values are 37.78&deg;C and 311K.
+* Enter 500K, which should be converted to 227&deg;C and 440&deg;F.
+
+Snapshot: `kelvin`
