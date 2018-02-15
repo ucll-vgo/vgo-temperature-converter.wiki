@@ -148,3 +148,11 @@ Snapshot: `celsius-binding`
 > Have Fahrenheit work with bindings too. Clean up your code: remove the `SliderValueChanged` method.
 
 Snapshot: `fahrenheit-binding`
+
+We now implemented a functional application. However, design-wise, a number of improvements need to be made. For example,
+
+* The temperature scale conversion logic is hidden inside a `CelsiusConverter` and `FahrentheitConverter` class. Say we need the same logic elsewhere, it would be quite clumsy to reuse these classes: we would need to invent dummy parameter values (i.e., the `targetType`, `parameter` and `culture` parameters which we ignored). We would also need to work with `string`s instead of `double`s, and type safety would be sacrificed due to the fact that everything is casted up to `object`.
+* The GUI should not "know" there are *three* temperature scales. It's as if you're writing a sorting function that assumes the list always contains exactly three items to be sorted. Just as we'd want a sorting function to be able to deal with an arbitrary number of items, adding new temperature scales should not require any changes to be made in the GUI.
+* There's still a lot of duplication going on in `MainWindow.xaml`. The set of controls associated with a temperature scale are all the same, save for some details.
+
+We will fix these shortcomings in the next section.

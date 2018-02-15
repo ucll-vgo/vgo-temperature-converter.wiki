@@ -9,6 +9,7 @@ It is imperative that you see this exercise as a useful source of information. T
 2. [First steps](first-steps)
 3. [Layout](layout)
 3. [Bindings](bindings)
+3. [Layering](layering)
 
 # Functionality
 
