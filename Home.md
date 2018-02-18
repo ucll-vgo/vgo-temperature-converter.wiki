@@ -5,58 +5,25 @@ As a consequence, they try to get through the instructions as quickly as they ar
 
 It is imperative that you see this exercise as a useful source of information. Take your time to actually *read* what you copy-pasted. Check that your interpretation is correct by experimenting: make small changes and verify that they do what you expected to. If they don't, don't ignore it but investigate or ask the lecturers about it. If you follow this advice, making the final project will be a *much* smoother experience.
 
+Note: while following this tutorial, you will be continuously asked to update your code. This is generally left as an exercise to you, but often you will be shown which exact changes need to be made in the form of a diff:
+
+```diff
+    Some existing code
+-   Line to be removed
++   Line to be added
+```
+
+Deleting lines is easy, and many of you will want to copy-paste to lines to be added. While we advice against this, as you will probably overlook many details, we can't force you to manually transcribe the code. If, despite our warning, you still want to copy-paste code, here's how you get rid of the little pluses at the beginning of each line: you can "block-select" them using your mouse while keeping the `alt`-key pressed.
+
 1. [Setting up the git repository](git)
 2. [First steps](first-steps)
 3. [Layout](layout)
-3. [Bindings](bindings)
-3. [Layering](layering)
-
-# Functionality
-
-Create single TextBox.
-Add Button "Convert Fahrenheit". Requires StackPanel.
-Implement Button's Click event. Give TextBox name.
-
-Exercise: Add second Button "Convert Celsius".
-Exercise: Make second TextBox.
-
-Adding labels.
-Add SolidColorBrush background to labels.
-Change to GradientBrush.
-Set TextBox's alignment to Center.
-Place Buttons to the right of the TextBoxes. Requires Grid, attached properties.
-
-Exercise: Add Kelvin
-
-Remove Buttons.
-Add Slider. Handle ValueChanged event.
-
-Introduce Bindings.
-First only for Kelvin.
-Then use ValueConverters for Celsius and Fahrenheit. Requires Resources.
-
-# Design
-Problems:
-* Cannot edit text boxes
-* Hardcoded scales
-* Domain code stuck in WPF-specific class
-* Duplicate code in V
-
-Introduce ConverterViewModel with single field TemperatureInKelvin
-Redirect bindings
-
-Create ITemperatureScale.
-Implement Kelvin, Celsius, Fahrenheit.
-
-Create TemperatureScaleViewModel. Links to ConverterVM and ITemperatureScale. ConverterVM creates one for each scale.
-Bind name and value. Use Mode=OneWay because no setter.
-Notice name works, but value does respond to slider changes.
-Time for observability.
-
-# Observability
-Expand ConverterVM.TemperatureInKelvin's getters and setters.
-Add Update to TemperatureScaleVMs.
-Have ConverterVM call Update in TemperatureInKelvin's setter.
+4. [Bindings](bindings)
+5. [Refactoring](refactoring)
+6. [MVVM](mvvm)
 
 
-# ItemsControl
+TODO:
+* Cells
+* Commands
+* Custom controls
