@@ -31,9 +31,9 @@ nothing to commit, working tree clean
 Right now, this directory contains the final code of the project.
 You can open the `TemperatureConverter.sln` file in Visual Studio if you wish, build it and run it.
 
-We will now ask git to 'go back in time'. As mentioned before, we made several snapshots during the development of the project, including one at the very beginning. We called this snapshot `empty-project`. Jumping back to this early snapshot is done with the following command:
+We will now ask git to 'go back in time'. As mentioned before, we made several snapshots during the development of the project, including one at the very beginning. We called this snapshot `start`. Jumping back to this early snapshot is done with the following command:
 ```
-$ git checkout empty-project
+$ git checkout start
 ```
 
 Let's now create a separate 'timeline' for you to work on. You will write your own code in this 'alternative universe'. In git terminology, this is called a *branch*. We create a branch called `student` as follows:
@@ -52,4 +52,6 @@ On branch student
 nothing to commit, working tree clean
 ```
 
+(Todo's are meant for the author of this tutorial, readers can ingore them)
 **TODO** Example of peeking into original timeline
+**TODO** Remove `empty-project` tag, it has been replaced by `start`
