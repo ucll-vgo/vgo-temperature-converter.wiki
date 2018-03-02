@@ -21,8 +21,9 @@ Deleting lines is easy, and many of you will want to copy-paste to lines to be a
 4. [Bindings](bindings)
 5. [Refactoring](refactoring)
 6. [MVVM](mvvm)
-7. [Commands](commands)
-8. [Reusable view components](reusable-view)
+7. [Cells](cells)
+8. [Commands](commands)
+9. [Reusable view components](reusable-view)
 
 
 TODO:
