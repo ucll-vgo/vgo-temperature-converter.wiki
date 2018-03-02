@@ -102,6 +102,8 @@ Snapshot: `fahrenheit-temperature-scale`
 >
 > * have a default constructor (i.e., a constructor taking no parameters);
 > * have a public property giving read/write access to the temperature scale; call this property `TemperatureScale`.
+>
+> *Important* Due to a mistake in the git repo (which has been fixed but probably after you've started working on this tutorial), the project's name is not `View` but `TemperatureConverter`. This causes the default namespace to also be called `TemperatureConverter`, meaning you now have both a class and a namespace with the same name. This can cause C# to get confused. To remedy this, give the class a different name (e.g. `TempConverter`).
 
 To make use of this new converter, perform the following changes:
 
