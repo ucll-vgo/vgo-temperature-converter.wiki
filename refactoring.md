@@ -302,9 +302,9 @@ Make use of this shortened version:
 
 -           if (PropertyChanged != null)
 -           {
--               PropertyChanged(this, new PropertyChangedEventArgs(nameof(PropertyChanged)));
+-               PropertyChanged(this, new PropertyChangedEventArgs(nameof(TemperatureInKelvin)));
 -           }
-+           PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(PropertyChanged)));
++           PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(TemperatureInKelvin)));
         }
     }
 ```
@@ -363,8 +363,8 @@ MainWindow constructor
     {
         InitializeComponent();
 
-+       slider.DataContext = this;
--       this.DataContext = this;
+-       slider.DataContext = this;
++       this.DataContext = this;
     }
 
 Repeat for each text box
