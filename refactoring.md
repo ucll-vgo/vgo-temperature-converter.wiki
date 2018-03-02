@@ -100,7 +100,7 @@ Snapshot: `fahrenheit-temperature-scale`
 >
 > Note that, in order to be able to make use of it from within the XAML file, the `TemperatureConverter` class should:
 >
-> * have a default constructor (i.e., a constructor taking no paramaters);
+> * have a default constructor (i.e., a constructor taking no parameters);
 > * have a public property giving read/write access to the temperature scale; call this property `TemperatureScale`.
 
 To make use of this new converter, perform the following changes:
