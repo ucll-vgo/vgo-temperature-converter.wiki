@@ -217,7 +217,7 @@ textBlock2.Background = brush;
         </LinearGradientBrush>
     </Window.Resources>
     ...
-    <TextBlock Background="{StaticResource brush">
+    <TextBlock Background="{StaticResource brush}" ...>
 </Window>
 ```
 
