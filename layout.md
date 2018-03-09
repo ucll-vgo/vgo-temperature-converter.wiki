@@ -6,7 +6,7 @@ Note: how nice your GUI looks does not matter for this course. The purpose of th
 
 ## Labels and their properties
 
-Right now, you should have two text boxes. One shows a temperature in &deg;C, the other in &deg;, but it is definitely not clear which text box corresponds to which temperature scale. Let's add labels.
+Right now, you should have two text boxes. One shows a temperature in &deg;C, the other in &deg;F, but it is definitely not clear which text box corresponds to which temperature scale. Let's add labels.
 
 ```diff
     <Window x:Class="View.MainWindow"
