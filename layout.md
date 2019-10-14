@@ -169,7 +169,7 @@ describe the exact same thing. Of course, it does not make much sense to use the
 +               </TextBlock.Background>
 +           </TextBlock>
             <TextBox x:Name="celsiusTextBox" HorizontalContentAlignment="Center" FontSize="16" />
--           <TextBox x:Name="fahrenheitTextBox" HorizontalContentAlignment="Center" FontSize="16" />
+-           <TextBlock Text="Fahrenheit" Background="#AAA" FontWeight="Bold" FontSize="16" Padding="2" />
 +           <TextBlock Text="Fahrenheit" FontWeight="Bold" FontSize="16" Padding="2">
 +               <TextBlock.Background>
 +                   <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
@@ -178,6 +178,7 @@ describe the exact same thing. Of course, it does not make much sense to use the
 +                   </LinearGradientBrush>
 +               </TextBlock.Background>
 +           </TextBlock>
+            <TextBox x:Name="fahrenheitTextBox" HorizontalContentAlignment="Center" FontSize="16" />
             <Button Content="Convert to Celsius" Click="ConvertToCelsius" FontSize="16" />
             <Button Content="Convert to Fahrenheit" Click="ConvertToFahrenheit" FontSize="16" />
         </StackPanel>
