@@ -53,10 +53,10 @@ Check that everything works correctly by building the entire solution (`CTRL-SHI
 
 > ## Exercise
 >
->  Lastly, change the namespace names. Open `TemperatureScale.cs` from `Model` and notice the `namespace View` line. Replace `View` by `Model` (do not use refactoring as it will change too much.) Build the solution. Visual Studio will complain about `ViewModel.cs`. Open that file and add the appropriate `using` at the top of the file. Build to see if it works.
+> Lastly, change the namespace names. Open `TemperatureScale.cs` from `Model` and notice the `namespace View` line. Replace `View` by `Model` (do not use refactoring as it will change too much.) Build the solution. Visual Studio will complain about `ViewModel.cs`. Open that file and add the appropriate `using` at the top of the file. Build to see if it works.
 >
 > Also change the namespace in `ViewModel.cs` to `ViewModel`. Make the necessary changes so that everything builds correctly.
 
 Snapshot: `projects`
 
-Dividing our project into several projects has the advantage that we now have "machine checked" dependencies: we have to explicitly declare which project relies on which other, and if we make a mistake, Visual Studio will complain about it. For example, we now know for certain that the model is not dependent on the view nor the view model. We should always endeavor the have the machine automatically check our work for us.
+Dividing our project into several projects has the advantage that we now have "machine checked" dependencies: we have to explicitly declare which project relies on which other, and if we make a mistake, Visual Studio will complain about it. For example, we now know for certain that the model is not dependent on the view nor the view model. We should always endeavor to have the machine automatically check our work for us.

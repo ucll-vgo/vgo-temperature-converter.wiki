@@ -177,7 +177,7 @@ The class has a single property `Value`. Whenever it is set, it fires a `Propert
     }
 ```
 
-Originally, the constructor's default parameter value was `null`. However, now that we changed the type from `object` to `T`, `null` is not necessarily a valid default parameter value. For example, if `T = bool`, `null` is not permitted. For such cases, C# introduced `default(T)` which will automatically choose the the right default value for `T`: `0` for `int`, `false` for `bool`, etc.
+Originally, the constructor's default parameter value was `null`. However, now that we changed the type from `object` to `T`, `null` is not necessarily a valid default parameter value. For example, if `T = bool`, `null` is not permitted. For such cases, C# introduced `default(T)` which will automatically choose the right default value for `T`: `0` for `int`, `false` for `bool`, etc.
 
 Usage would look like this:
 ```cs
