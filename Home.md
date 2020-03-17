@@ -24,3 +24,53 @@ Deleting lines is easy, and many of you will want to copy-paste to lines to be a
 7. [Cells](cells)
 8. [Commands](commands)
 9. [Reusable view components](reusable-view)
+
+## Need Help?
+
+If you're stuck somewhere, we'll be happy to help you out.
+Normally, you should ask for help during lab sessions.
+In case this is not possible (say, a worldwide virus outbreak),
+you can try to contact us by e-mail.
+
+In order to help you out, however, we do need access to your code.
+**Please** don't bother sending random pieces of code, or worse,
+screenshots of your code. When trying to find a mistake, we generally
+do not stare at your code, we compile it and check for compiler errors.
+If there are none, we run and debug it. In order to be able to do that,
+we need your entire project.
+
+**Do not send us your project as a zip.** Instead, use git.
+
+### First time
+
+Follow these steps:
+
+* On GitHub:
+  * Create a new **empty** repository.
+  * The name of the repository doesn't matter, but it makes the most sense to call it `TemperatureConverter`.
+  * To reiterate: make sure the repo you create is empty, otherwise you'll have trouble pushing later.
+* On your local machine:
+  * Open a shell in your project's directory.
+  * Register your own GitHub repo as a new remote named `upstream`:
+    ```bash
+    git remote add upstream URL
+    ```
+    Replace `URL` by the URL of your GitHub repo.
+  * Push all branches at once.
+    ```bash
+    git push --all -u upstream
+    ```
+
+### Afterwards
+
+If you need to push your changes again later, omit the `-u`:
+
+```bash
+git push --all upstream
+```
+
+To pull changes from all branches:
+
+```bash
+git pull --all upstream
+```
