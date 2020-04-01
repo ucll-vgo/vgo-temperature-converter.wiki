@@ -62,7 +62,7 @@ This action+condition package is exactly what a `Command` is.
 
 ## Implementation
 
-In essence, a `Command` is a "disableable function". Let's try to define an interface `ICommand`. Nno need to copy-paste this, `ICommand` already exists; this is merely an explanation of how it works.
+In essence, a `Command` is a "disableable function". Let's try to define an interface `ICommand`. No need to copy-paste this, `ICommand` already exists; this is merely an explanation of how it works.
 
 ```cs
 interface ICommand
