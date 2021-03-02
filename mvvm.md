@@ -46,7 +46,7 @@ Currently, our application compiles to a single .exe file in which all three lay
 > * Repeat these steps, but use `ViewModel` as name.
 > * `TemperatureScale.cs` currently resides in the `View`-project. Copy (drag and drop) it to the `Model` project and remove it from the `View` project.
 > * Analogously, move `ViewModel.cs` to the `ViewModel` project.
-> * Right-click on `ViewModel`&rightarrow;`References`, right-click Add Reference. Add a check mark to the `Model` project, to tell Visual Studio that `ViewModel` depends on `Model`.
+> * Right-click on `ViewModel` and choose to add references. Add a check mark to the `Model` project, to tell Visual Studio that `ViewModel` depends on `Model`.
 > * `View` depends on `ViewModel`. Add a reference.
 
 Check that everything works correctly by building the entire solution (`CTRL-SHIFT-B`).
