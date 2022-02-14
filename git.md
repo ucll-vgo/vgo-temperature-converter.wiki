@@ -61,5 +61,6 @@ On branch student
 nothing to commit, working tree clean
 ```
 
-// * **TODO** Example of peeking into original timeline
-//* **TODO** Remove `empty-project` tag, it has been replaced by `start`
+(Ignore this)
+* **TODO** Example of peeking into original timeline
+* **TODO** Remove `empty-project` tag, it has been replaced by `start`
