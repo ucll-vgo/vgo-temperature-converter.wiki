@@ -61,7 +61,7 @@ This means we need 9 conversions, which is a bit much. Say we want to add a scal
 
 Instead of 9 conversions, we only need 5. If more scales were added, the number of conversions needed would grow much slowlier: 7, 9, 11, 13, &hellip;
 
-So, let's equip `ITemperatureScale` with methods to convert from and to our "central scale", i.e., Kelvin. 
+So, let's equip `ITemperatureScale` with methods to convert from and to our "central scale", i.e., Kelvin.
 
 ```diff
     public interface ITemperatureScale
@@ -670,7 +670,7 @@ We can clean up the code a bit:
 This makes use of an "anonymous method" (also called a *lambda*): it is a method whose full definition is written exactly where it's needed.
 
 * The `(sender, args)` part before the arrow represents the parameters. Types are automatically inferred for you by the compiler.
-* The method's body comes after the body.
+* The method's body comes after the arrow.
 * The method is not given a name as it would be redundant. When you write `i *= 2`, you do not first name `2` either.
 
 The advantage of this approach is that we don't pollute the class with unnecessary methods. If someone else needs to work on your code, they have one less method to bother with. Another potential advantage is that a lambda can capture local variables, but we do not make use of that capability in this situation. We will at a later time though.
