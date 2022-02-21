@@ -11,7 +11,7 @@ For example, say you wish to store it at `D:\School\VGO\temperature-converter`, 
 In the Git Bash shell, enter the following command (omit the `$`: it serves only to indicate that what follows is something you're supposed to write in the shell).
 
 ```bash
-$ git clone https://github.com/UCLeuvenLimburg/vgo-temperature-converter.git temperature-converter
+$ git clone https://github.com/ucll-vgo/vgo-temperature-converter.git temperature-converter
 ```
 
 This command asks git to download the repository stored at the given url into a new directory `temperature-converter`. Feel free to use another name if you wish.
@@ -61,6 +61,6 @@ On branch student
 nothing to commit, working tree clean
 ```
 
-(Todo's are meant for the author of this tutorial, readers can ingore them)
+(Ignore this)
 * **TODO** Example of peeking into original timeline
 * **TODO** Remove `empty-project` tag, it has been replaced by `start`
