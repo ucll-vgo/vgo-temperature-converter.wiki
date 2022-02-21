@@ -1,6 +1,6 @@
 # First Steps
 
-If you haven't yet, open the solution (`.sln`) in the repository. A solution consists of multiple projects that belong together. You can compare it to Eclipse's workspace. In our case, our solution is named `TemperatureConverter` and has only one project, named `View`. Why we choose this odd name will become clear later.
+If you haven't yet, open the solution (`.sln`) in the repository. A solution consists of multiple projects that belong together. In our case, our solution is named `TemperatureConverter` and has only one project, named `View`. Why we choose this odd name will become clear later.
 
 Let's first take a quick peek into the future, to get an idea what we will be implementing. Execute the following command in the Git Bash shell:
 
