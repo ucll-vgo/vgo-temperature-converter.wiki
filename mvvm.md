@@ -40,7 +40,7 @@ Currently, our application compiles to a single .exe file in which all three lay
 >
 > * In the solution explorer, right click on the solution TemperatureConverter (*not* the project).
 > * In this context menu, choose "New Project".
-> * From the list, pick Class Library. *Depending on the version of Visual Studio, you might have to make a choice between multiple types of Class Library. As of this writing, you should pick the ".NET Framework" one. If in doubt, ask the lecturer.*
+> * From the list, pick `Class Library (.NET Framework)`. *Make sure you pick the one mentioning ".NET Framework".*
 > * Name it `Model`.
 > * Visual Studio automatically adds a file, probably named `Class1.cs`. Remove it.
 > * Repeat these steps, but use `ViewModel` as name.
