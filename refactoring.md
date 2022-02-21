@@ -59,7 +59,7 @@ This means we need 9 conversions, which is a bit much. Say we want to add a scal
 * &deg;F &rightarrow; K
 * &deg;C &rightarrow; K
 
-Instead of 9 conversions, we only need 5. If more scales were added, the number of conversions needed would grow much slowlier: 7, 9, 11, 13, &hellip;
+Instead of 9 conversions, we only need 5. If more scales were added, the number of conversions needed would grow much more slowly: 7, 9, 11, 13, &hellip;
 
 So, let's equip `ITemperatureScale` with methods to convert from and to our "central scale", i.e., Kelvin.
 
