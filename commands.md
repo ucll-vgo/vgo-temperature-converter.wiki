@@ -216,7 +216,7 @@ We could now define a second command `DecrementCommand`, but it would be identic
 > ## Exercise
 >
 > * Rename `IncrementCommand` to `AddCommand` (reminder: Visual Studio has refactoring capabilities.)
-> * Rename `TemperatureScaleViewModel`'s to `Add`.
+> * Rename `TemperatureScaleViewModel`'s `Increment` to `Add`.
 > * Add an extra field `delta` which represents the "direction". It is `+1` for `Increment` and `-1` for `Decrement`.
 > * Perform the necessary changes to the XAML and `TemperatureScaleViewModel` so that everything works as intended.
 
