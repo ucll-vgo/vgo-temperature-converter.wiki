@@ -5,7 +5,7 @@ This exercise backed by a git repository. Technically, it is 100% superfluous: y
 What, then, is the use of this repository? It can help out you when you're stuck. This tutorial lets you write a simple GUI application in steps. We have performed these steps ourselves (so as to make sure everything works as intended) and at regular times, we took "snapshots" of the current state of code using git. In other words, you can use git to retrieve such a snapshot, effectively asking "What should my code look like at this point in the guide?"
 
 In order to demonstrate this, we need you to first download the full git repository.
-Start by choosing a *parent* directory in which to store it. Git will take care of creating a subdirectory. Open Git Basb in this parent directory.
+Start by choosing a *parent* directory in which to store it. Git will take care of creating a subdirectory. Open Git Bash in this parent directory.
 For example, say you wish to store it at `D:\School\VGO\temperature-converter`, you need only create `D:\School\VGO` and open Git Bash there.
 
 In the Git Bash shell, enter the following command (omit the `$`: it serves only to indicate that what follows is something you're supposed to write in the shell).
