@@ -13,7 +13,7 @@ Note: while following this tutorial, you will be continuously asked to update yo
 +   Line to be added
 ```
 
-Deleting lines is easy, and many of you will want to copy-paste to lines to be added. While we advice against this, as you will probably overlook many details, we can't force you to manually transcribe the code. If, despite our warning, you still want to copy-paste code, here's how you get rid of the little pluses at the beginning of each line: you can "block-select" them using your mouse while keeping the `alt`-key pressed.
+Deleting lines is easy, and many of you will want to copy-paste lines that are to be added. While we advice against this, as you will probably overlook many details, we can't force you to manually transcribe the code. If, despite our warning, you still want to copy-paste code, here's how you get rid of the little pluses at the beginning of each line: you can "block-select" them using your mouse while keeping the `alt`-key pressed.
 
 1. [Setting up the git repository](git)
 2. [First steps](first-steps)
