@@ -152,7 +152,7 @@ The class has a single property `Value`. Whenever it is set, it fires a `Propert
 -       private object contents;
 +       private T contents;
 
--       public Cell(T initialContents = null)
+-       public Cell(object initialContents = null)
 +       public Cell(T initialContents = default(T))
         {
             this.contents = initialContents;
